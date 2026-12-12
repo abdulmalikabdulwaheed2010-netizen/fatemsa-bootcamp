@@ -10,6 +10,8 @@ function Navbar() {
       <Link to="/">Home</Link>
       <Link to="/playground">Playground</Link>
       <Link to="/contact-us">Contact Us</Link>
+      <Link to="/auth">Auth</Link>
+      <Link to="/validator">Validator</Link>
     </nav>
   );
 }
